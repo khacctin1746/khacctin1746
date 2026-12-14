@@ -5,11 +5,10 @@
 <br>I enjoy building creative and unique features to bring fresh experiences to players. My main focus is developing custom systems, gameplay mechanics, and plugins for Minecraft servers. I'm also passionate about learning backend development and continuously improving my programming skills.
 
 ## Tech Stack:
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;&nbsp;
+<p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" />
-
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;&nbsp;
 </p>
 
 ## Stats:
